@@ -7,6 +7,11 @@
 
 Ещё есть **проигрыватель** (ноты бегут за музыкой), страница **«Анализ и проверки»** и **генератор** — новая фортепианная пьеса по описанию, шаблону или в стиле известной пьесы.
 
+## Запись → MIDI с телефона (MuScriptor)
+Если пьесы нет в MIDI, а есть только запись: откройте тетрадку Google Colab
+[tools/colab/muscriptor_phone.ipynb](https://colab.research.google.com/github/A22V/shopendirizhor/blob/main/tools/colab/muscriptor_phone.ipynb),
+нажмите «Выполнить всё», выберите запись — получите MIDI для Оркестратора. Нужен ключ Hugging Face в «Секретах» Colab (`HF_TOKEN`).
+
 ## Где работает
 Приложение живёт в облаке Streamlit Community Cloud. Код берётся из этого репозитория: после изменений в GitHub нужно нажать **Manage app → Reboot app**.
 Настройки и ключи моделей вписываются в **Streamlit Secrets** (не в код).
